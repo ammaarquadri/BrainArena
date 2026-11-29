@@ -1,10 +1,14 @@
 <div align="center">
 
-# ⚡ BRAINARENA
-
+# ⚡ BRAINARENA ⚡
+ 
 ### THINK. COMPETE. CONQUER.
 
 **Five Games. One Arena. Endless Challenges.**
+
+![Games](https://img.shields.io/badge/GAMES-05-22D3EE?style=for-the-badge)
+![Levels](https://img.shields.io/badge/LEVELS-30-8B5CF6?style=for-the-badge)
+![Multiplayer](https://img.shields.io/badge/MULTIPLAYER-1v1-EC4899?style=for-the-badge)
 
 **Created & Developed by [Ammaar Quadri](https://www.linkedin.com/in/ammaarquadri/)**
 
@@ -15,6 +19,14 @@
 </div>
 
 ---
+
+<p align="center">
+  <a href="https://brainarena-erj.pages.dev/">
+    <img src="screenshots/1.png" alt="BrainArena project showcase" width="100%" />
+  </a>
+</p>
+
+<p align="center"><em>Enter the Arena — explore the live experience.</em></p>
 
 ## 🎮 About BrainArena
 
@@ -75,18 +87,55 @@ BrainArena is a full-stack gaming platform that brings logical reasoning, invest
 | Production deployment | Cloudflare Pages |
 | Hosting expenditure at launch | ₹0 additional hosting cost |
 
-All casual campaigns passed automated testing. Initial ranked TypeStorm scoring and a live two-player race were verified; exhaustive live ranked and multiplayer edge-case testing remains ongoing.
+All casual campaigns passed automated testing. Initial ranked TypeStorm scoring and a live two-player race were verified; exhaustive live ranked and multiplayer edge-case testing remains outstanding.
 
 ## 📸 Screenshots
 
-Explore the [14 project screenshots](screenshots/) for a visual walkthrough of the interface, games and competitive features.
+Explore the [project screenshots](screenshots/) for a visual walkthrough of the interface, games and competitive features.
+
+<p align="center">
+  <a href="screenshots/2.png"><img src="screenshots/2.png" alt="BrainArena screenshot 2" width="100%" /></a>
+  <br/><sub>Showcase · 02</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/3.png"><img src="screenshots/3.png" alt="BrainArena screenshot 3" width="100%" /></a><br/><sub>Showcase · 03</sub></td>
+    <td width="50%" align="center"><a href="screenshots/4.png"><img src="screenshots/4.png" alt="BrainArena screenshot 4" width="100%" /></a><br/><sub>Showcase · 04</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/5.png"><img src="screenshots/5.png" alt="BrainArena screenshot 5" width="100%" /></a><br/><sub>Showcase · 05</sub></td>
+    <td width="50%" align="center"><a href="screenshots/6.png"><img src="screenshots/6.png" alt="BrainArena screenshot 6" width="100%" /></a><br/><sub>Showcase · 06</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/7.png"><img src="screenshots/7.png" alt="BrainArena screenshot 7" width="100%" /></a><br/><sub>Showcase · 07</sub></td>
+    <td width="50%" align="center"><a href="screenshots/8.png"><img src="screenshots/8.png" alt="BrainArena screenshot 8" width="100%" /></a><br/><sub>Showcase · 08</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/9.png"><img src="screenshots/9.png" alt="BrainArena screenshot 9" width="100%" /></a><br/><sub>Showcase · 09</sub></td>
+    <td width="50%" align="center"><a href="screenshots/10.png"><img src="screenshots/10.png" alt="BrainArena screenshot 10" width="100%" /></a><br/><sub>Showcase · 10</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/11.png"><img src="screenshots/11.png" alt="BrainArena screenshot 11" width="100%" /></a><br/><sub>Showcase · 11</sub></td>
+    <td width="50%" align="center"><a href="screenshots/12.png"><img src="screenshots/12.png" alt="BrainArena screenshot 12" width="100%" /></a><br/><sub>Showcase · 12</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="screenshots/13.png"><img src="screenshots/13.png" alt="BrainArena screenshot 13" width="100%" /></a><br/><sub>Showcase · 13</sub></td>
+    <td width="50%" align="center"><a href="screenshots/14.png"><img src="screenshots/14.png" alt="BrainArena screenshot 14" width="100%" /></a><br/><sub>Showcase · 14</sub></td>
+  </tr>
+</table>
+
+<sub>Click any screenshot to view it at full resolution.</sub>
 
 ## 📚 Project Documentation
+
+[![Handbook](https://img.shields.io/badge/READ-PROJECT_HANDBOOK-0891b2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Documentation/BrainArena_Project_Handbook_2026.pdf)
+[![Presentation](https://img.shields.io/badge/VIEW-PRESENTATION-8B5CF6?style=for-the-badge)](Documentation/BrainArena_Premium_Project_Presentation_2026.pptx)
 
 | Resource | Description |
 | :--- | :--- |
 | [Project Handbook (PDF)](Documentation/BrainArena_Project_Handbook_2026.pdf) | Project overview, features, architecture and technical highlights |
-| [Project Presentation (PowerPoint)](Documentation/BrainArena_Premium_Project_Presentation_2026.ppt) | Professional visual project showcase |
+| [Project Presentation (PowerPoint)](Documentation/BrainArena_Premium_Project_Presentation_2026.pptx) | Professional visual project showcase |
 
 [Browse all documentation →](Documentation/)
 
