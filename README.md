@@ -85,10 +85,10 @@ Explore the [14 project screenshots](screenshots/) for a visual walkthrough of t
 
 | Resource | Description |
 | :--- | :--- |
-| [Project Handbook (PDF)](documentation/BrainArena_Project_Handbook_2026.pdf) | Project overview, features, architecture and technical highlights |
-| [Project Presentation (PowerPoint)](documentation/BrainArena_Premium_Project_Presentation_2026.ppt) | Professional visual project showcase |
+| [Project Handbook (PDF)](Documentation/BrainArena_Project_Handbook_2026.pdf) | Project overview, features, architecture and technical highlights |
+| [Project Presentation (PowerPoint)](Documentation/BrainArena_Premium_Project_Presentation_2026.ppt) | Professional visual project showcase |
 
-[Browse all documentation →](documentation/)
+[Browse all documentation →](Documentation/)
 
 ## 🌐 Live Demo
 
